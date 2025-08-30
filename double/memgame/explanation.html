@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio Mestre do Brilho</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body style="margin: 0; min-height: 100vh; background: linear-gradient(to bottom, #e6f2f7, #ffffff);">
+  <div class="start-screen" style="height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 20px;">
+    <div class="content-wrapper" style="text-align: center; max-width: 600px;">
+      <img src="assets/Nivea_Logo.png" alt="Nivea Logo" class="nivea-logo" style="width: 120px; height: 120px; margin-bottom: 2px;">
+      <h1 class="title" style="color: #0532a1; margin: 5px 0;">Desafio Mestre do Brilho</h1>
+      <p class="subtitle" style="color: #0532a1;  margin: 10px 0;">Combine o ingrediente do Even Glow com<br>seu benefício correspondente.</p>
+      <p class="time-limit" style="color: #0532a1;  margin: 10px 0;">Limite de tempo: 1 minuto e 50 segundos</p>
+      <p class="ready" style="color: #0532a1; font-weight: bold; margin: 10px 0;">Pronto?</p>
+      <button class="play-button" onclick="window.location.href='game.html'" style="background: #0532a1; color: white; border: none; padding: 10px 30px; border-radius: 25px; margin: 10px 0; cursor: pointer;">Jogar</button>
+      
+      <div class="ingredients-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; max-width: 500px;">
+        <div class="ingredient-item" style="display: flex; flex-direction: column; align-items: center; padding: 10px;">
+          <img src="assets/3.png" alt="Turmeric" style="width: 60px; height: 60px; object-fit: contain;">
+          <span style="margin-top: 5px;">Açafrão</span>
+          <span class="benefit" style="background: #f5e6d3; padding: 5px 10px; border-radius: 15px; font-size: 0.9em;">Clareamento Natural</span>
+        </div>
+        <div class="ingredient-item" style="display: flex; flex-direction: column; align-items: center; padding: 10px;">
+          <img src="assets/4.png" alt="Vitamin C" style="width: 60px; height: 60px; object-fit: contain;">
+          <span style="margin-top: 5px;">Vitamina C</span>
+          <span class="benefit" style="background: #f5e6d3; padding: 5px 10px; border-radius: 15px; font-size: 0.9em;">Redução de Manchas Escuras</span>
+        </div>
+        <div class="ingredient-item" style="display: flex; flex-direction: column; align-items: center; padding: 10px;">
+          <img src="assets/1.png" alt="Pearl Extract" style="width: 60px; height: 60px; object-fit: contain;">
+          <span style="margin-top: 5px;">Extrato de Pérola</span>
+          <span class="benefit" style="background: #f5e6d3; padding: 5px 10px; border-radius: 15px; font-size: 0.9em;">Realce de Luminosidade</span>
+        </div>
+        <div class="ingredient-item" style="display: flex; flex-direction: column; align-items: center; padding: 10px;">
+          <img src="assets/2.png" alt="SPF 15" style="width: 60px; height: 60px; object-fit: contain;">
+          <span style="margin-top: 5px;">SPF 15</span>
+          <span class="benefit" style="background: #f5e6d3; padding: 5px 10px; border-radius: 15px; font-size: 0.9em;">Proteção Solar</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio Mestre do Brilho</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <div class="game-screen">
+    <img src="assets/Nivea_Logo.png" alt="Top decoration" style="width: 150px; height: auto;">
+    <div class="game-info">
+      <p class="timer">1:50</p>
+      <p id="score" class="score">Pontuação: 0</p>
+    </div>
+    <div class="game-board" id="game-board"></div>
+  </div>
+
+  <div class="result-screen">
+    <div class="result-content">
+      <h2 class="result-score"></h2>
+      <img src="assets/prize.png" id="prize" alt="Result Image" class="result-image">
+      <a class="restart-button" href="index.html">Restart</a>
+    </div>
+  </div>  
+
+  <script src="js/game.js"></script>
+</body>
+</html>
